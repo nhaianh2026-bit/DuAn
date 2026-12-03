@@ -1,0 +1,1 @@
+<section class="empty-state error-state container"><div class="empty-icon">🔒</div><h1>403 – Không có quyền truy cập</h1><p>Khu vực này chỉ dành cho tài khoản Admin.</p><a class="button button-primary" href="<?= e(url()) ?>">Về trang chủ</a></section>

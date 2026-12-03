@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Phong cảnh núi non sông nước Ninh Bình">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#133a32"/>
+      <stop offset="55%" stop-color="#1f584b"/>
+      <stop offset="100%" stop-color="#5d7f68"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2d396" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f2d396" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#204e44"/>
+      <stop offset="100%" stop-color="#0f2d27"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="720" fill="url(#sky)"/>
+  <circle cx="1180" cy="185" r="240" fill="url(#sunGlow)"/>
+  <circle cx="1180" cy="185" r="68" fill="#efd093" opacity="0.82"/>
+  <path d="M0 440 Q140 270 280 390 Q410 195 570 370 Q710 215 860 365 Q1020 175 1190 355 Q1340 230 1480 345 L1600 285 V720 H0 Z" fill="#18473c" opacity="0.72"/>
+  <path d="M0 480 Q180 330 330 455 Q500 265 660 445 Q840 250 1005 440 Q1170 280 1335 435 Q1470 345 1600 410 V720 H0 Z" fill="#123930" opacity="0.88"/>
+  <path d="M0 515 Q320 475 680 515 T1360 505 L1600 498 V720 H0 Z" fill="url(#river)"/>
+  <path d="M180 565 Q480 545 800 570 T1420 560" stroke="#9ec4b6" stroke-width="3" fill="none" opacity="0.25"/>
+  <path d="M350 615 Q680 595 1020 622 T1540 610" stroke="#e8c78b" stroke-width="2.5" fill="none" opacity="0.24"/>
+  <g transform="translate(1055,542)" fill="#0d2621" opacity="0.9">
+    <path d="M0 16 Q50 30 118 14 L104 26 Q52 34 12 24 Z"/>
+    <circle cx="42" cy="8" r="5"/>
+    <path d="M35 15 L48 15 L44 22 L36 22 Z"/>
+    <path d="M46 15 L62 24" stroke="#0d2621" stroke-width="2.5"/>
+  </g>
+</svg>

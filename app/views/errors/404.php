@@ -1,0 +1,1 @@
+<section class="empty-state error-state container"><div class="empty-icon">⌕</div><h1>404 – Không tìm thấy trang</h1><p>Đường dẫn không tồn tại hoặc nội dung đã được chuyển đi.</p><a class="button button-primary" href="<?= e(url()) ?>">Về trang chủ</a></section>
